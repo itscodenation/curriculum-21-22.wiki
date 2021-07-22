@@ -14,7 +14,7 @@
 |:-------|:-------|:-------|:-------|
 |1.1| [Code HS: What is the Web?](https://codehs.com/library/course/1939/module/2817): Students get a high level introduction to the Internet and how it functions, investigate how the Internet has impacted society over time, and set course goals for themselves.|N/A|45X3|
 |1.1| [Codecademy](https://www.codecademy.com/learn/welcome-to-codecademy): This section allows students to make small changes to preexisting code so they can get excited about what programming can do|N/A|45|
-|1.2| [Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/): We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|N/A|N/A|
+|1.3| [Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/): We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|N/A|N/A|
 |1.3| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=b0b290fc-2e3e-45c2-9074-d015780d28b4): Volunteers can use this fun bingo game as a team-building activity. Volunteers should update the questions for their classrooms. You'll split the class into 3 teams and have them answer questions from week 1.|N/A|15-30|
 
 
@@ -69,17 +69,17 @@
 
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|4.1| [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d): This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page|N/A|5|
-|4.1| [Codecademy: Box Model](https://www.codecademy.com/courses/learn-css/lessons/box-model-intro/exercises/box-model?action=resume_content_item): This section could serve as a review of the flexbox model taught in Code Nation lessons, while also going into more detail. |N/A|45X2|
-|4.2|[Simpson Layout Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5): Practice your CSS with the Simpsons.|[Simpson CSS Solution](https://popcode.org/?snapshot=c41c41e3-dc02-40e2-83ee-daaccf72c726)|20|
-|4.2| [Khan Academy: Layout](https://www.khanacademy.org/computing/computer-programming/html-css/css-layout-properties/pt/css-grouping-elements): (24m video + 30m activities) |N/A|54|
-|4.2| [Popcode Lab: Box Model](https://popcode.org/?snapshot=3ca19538-2950-4345-88e5-8c0a52122b71): Create a website about climate change |To be Devloped|30|
-|4.3|[Flexbox with Nested Divs example](https://popcode.org/?snapshot=c5799dbb-b4bd-400a-90c9-84b15f353fb3): Use this Popcode page to help illustrate how flexboxes/divs behave with multiple levels of nesting.|N/A|5|
-|4.3|[Flexbox Froggy](https://flexboxfroggy.com/): Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!|N/A|N/A|
-|4.3|[Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|N/A|N/A|
-|4.3|[Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies): A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|N/A|N/A|
-|4.3|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email): This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|N/A|N/A|
-|4.3|[Popcode Lab: Responsive Layout](https://popcode.org/?snapshot=203fdf77-0467-4917-acd1-7a45ee47eaa3): You have been hired to create a responsive website for an old social media account called MySpace. They want you to create a sample profile of a fake person.|To be developed|30|
+|4.2| [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d): This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page|N/A|5|
+|4.2| [Codecademy: Box Model](https://www.codecademy.com/courses/learn-css/lessons/box-model-intro/exercises/box-model?action=resume_content_item): This section could serve as a review of the flexbox model taught in Code Nation lessons, while also going into more detail. |N/A|45X2|
+|4.3|[Simpson Layout Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5): Practice your CSS with the Simpsons.|[Simpson CSS Solution](https://popcode.org/?snapshot=c41c41e3-dc02-40e2-83ee-daaccf72c726)|20|
+|4.3| [Khan Academy: Layout](https://www.khanacademy.org/computing/computer-programming/html-css/css-layout-properties/pt/css-grouping-elements): (24m video + 30m activities) |N/A|54|
+|4.3| [Popcode Lab: Box Model](https://popcode.org/?snapshot=3ca19538-2950-4345-88e5-8c0a52122b71): Create a website about climate change |To be Devloped|30|
+|4.4|[Flexbox with Nested Divs example](https://popcode.org/?snapshot=c5799dbb-b4bd-400a-90c9-84b15f353fb3): Use this Popcode page to help illustrate how flexboxes/divs behave with multiple levels of nesting.|N/A|5|
+|4.4|[Flexbox Froggy](https://flexboxfroggy.com/): Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!|N/A|N/A|
+|4.4|[Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|N/A|N/A|
+|4.4|[Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies): A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|N/A|N/A|
+|4.4|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email): This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|N/A|N/A|
+|4.4|[Popcode Lab: Responsive Layout](https://popcode.org/?snapshot=203fdf77-0467-4917-acd1-7a45ee47eaa3): You have been hired to create a responsive website for an old social media account called MySpace. They want you to create a sample profile of a fake person.|To be developed|30|
 |4.P|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b): A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|N/A|45|
 |4.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
 |4.R|[HTML CSS Layout review Kahoot!](https://create.kahoot.it/details/code-nation-intro-review-html-css-layout/a18ea6ea-b3ff-4254-b389-f70b7c37eed0): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|15|
@@ -92,25 +92,25 @@
 ## Unit 5: Professional Skills
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|5.3|[TeacherPrep: Working as a programmer](https://techprep.org/why/): This site details the benefits of programming|N/A|15|
+|5.2|[TeacherPrep: Working as a programmer](https://techprep.org/why/): This site details the benefits of programming|N/A|15|
 |5R|School Website Rebuild: Have students rebuild their school's website using their HTML, CSS, and Layout and Positioning Skills.|N/A|90|
 
 ----
 ## Unit 6: jQuery
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
-|6.2|[jQuery .hide/.show Practice](https://popcode.org/?snapshot=a0a94f78-23c0-4e13-951b-97bba2fc326a): Using jQuery, hide and show the red, blue, and green boxes when the buttons are clicked.|To be developed|5|
-|6.2|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
-|6.3| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
-|6.4|[Colors jQuery .CSS Practice](https://popcode.org/?snapshot=c461914e-a51f-49e0-82d8-822b2bb3ca7b): Using the jQuery .css() action, paint the boxes with the colors in the rainbow.|To be developed|15|
-|6.4|[Out of this World Click Handler Practice](https://popcode.org/?gist=bfea696f21875e296a84119c3e3bd334): In this activity, students use the solar system to practice event handlers, .text, and .css.|N/A|15|
-|6.4|[Color the Boxes](https://popcode.org/?snapshot=fc8bf1c3-6635-40ad-94ab-887cb7ae3538): Using jQuery .CSS, color the even and odd boxes any color that you want.|N/A|15|
-|6.4| [Khan Academy: jQuery Actions](https://www.khanacademy.org/computing/computer-programming/html-js-jquery/dom-modification-with-jquery/pt/modifying-elements-with-jquery): Learn how you can use jQuery to modify elements of your webpage - to change their contents, class names, CSS styles, and attributes. |N/A|45|
-|6.5|[Angry Birds Query Activity](https://popcode.org/?snapshot=142d4945-ebe1-4df5-9125-7bee71219096): In this activity, students will use jQuery to manipulate the page.|To Be Developed|30|
-|6.5|[jQuery Button Game](https://popcode.org/?snapshot=e2165183-a406-46b1-ab2b-6a2b17952407): Students will create a fun logic game. Students play a brain teaser game, then use jQuery to add new game components. |To Be Developed|20|
-|6.5|[Streetfighter Ryu Activity](https://popcode.org/?snapshot=6169c1ae-a8a4-425f-9f3d-4d3fd5ed83e4): Students use jQuery event handlers to build a simple streetfighter game! |[Street Fighter Solution](http://isvictorious.github.io/jquery-streetfighter/)|15|
-|6.5|[Code Nation Shoes](https://popcode.org/?snapshot=21d33bef-4879-4cac-a60c-883e72661f40): Recreate the effects found on the Adidas example using jQuery. Instead of changing images after every jQuery event we will be swapping the background-color|To be developed|30|
-|6.5| [Khan Academy: Event Listeners](https://www.khanacademy.org/computing/computer-programming/html-js-jquery/dom-events-with-jquery/p/adding-event-listeners-with-jquery): Learn how to add event listeners in jQuery so that your JavaScript can respond to events on the page, like when a user clicks a button or drags an image. |N/A|45|
+|6.3|[jQuery .hide/.show Practice](https://popcode.org/?snapshot=a0a94f78-23c0-4e13-951b-97bba2fc326a): Using jQuery, hide and show the red, blue, and green boxes when the buttons are clicked.|To be developed|5|
+|6.3|[jQuery .text Practice](https://popcode.org/?gist=dcd54514271d1d6f1fc81622c705d386): Using jQuery, change the text so that it is about you when the buttons are clicked|To be developed|5|
+|6.4| [Popcode Lab: jQuery](https://popcode.org/?snapshot=6c859024-6c97-4bd4-bdfc-f6e2ba104e82): You have been asked to create a webpage for a local deli in your neighborhood.|To be Developed|30|
+|6.5|[Colors jQuery .CSS Practice](https://popcode.org/?snapshot=c461914e-a51f-49e0-82d8-822b2bb3ca7b): Using the jQuery .css() action, paint the boxes with the colors in the rainbow.|To be developed|15|
+|6.5|[Out of this World Click Handler Practice](https://popcode.org/?gist=bfea696f21875e296a84119c3e3bd334): In this activity, students use the solar system to practice event handlers, .text, and .css.|N/A|15|
+|6.5|[Color the Boxes](https://popcode.org/?snapshot=fc8bf1c3-6635-40ad-94ab-887cb7ae3538): Using jQuery .CSS, color the even and odd boxes any color that you want.|N/A|15|
+|6.5| [Khan Academy: jQuery Actions](https://www.khanacademy.org/computing/computer-programming/html-js-jquery/dom-modification-with-jquery/pt/modifying-elements-with-jquery): Learn how you can use jQuery to modify elements of your webpage - to change their contents, class names, CSS styles, and attributes. |N/A|45|
+|6.6|[Angry Birds Query Activity](https://popcode.org/?snapshot=142d4945-ebe1-4df5-9125-7bee71219096): In this activity, students will use jQuery to manipulate the page.|To Be Developed|30|
+|6.6|[jQuery Button Game](https://popcode.org/?snapshot=e2165183-a406-46b1-ab2b-6a2b17952407): Students will create a fun logic game. Students play a brain teaser game, then use jQuery to add new game components. |To Be Developed|20|
+|6.6|[Streetfighter Ryu Activity](https://popcode.org/?snapshot=6169c1ae-a8a4-425f-9f3d-4d3fd5ed83e4): Students use jQuery event handlers to build a simple streetfighter game! |[Street Fighter Solution](http://isvictorious.github.io/jquery-streetfighter/)|15|
+|6.6|[Code Nation Shoes](https://popcode.org/?snapshot=21d33bef-4879-4cac-a60c-883e72661f40): Recreate the effects found on the Adidas example using jQuery. Instead of changing images after every jQuery event we will be swapping the background-color|To be developed|30|
+|6.6| [Khan Academy: Event Listeners](https://www.khanacademy.org/computing/computer-programming/html-js-jquery/dom-events-with-jquery/p/adding-event-listeners-with-jquery): Learn how to add event listeners in jQuery so that your JavaScript can respond to events on the page, like when a user clicks a button or drags an image. |N/A|45|
 |6.P|[jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1EQmlOOWRYIxdO0Ofi_TSugFOk1WkVvX0EKYBlzQT_bw/edit#slide=id.g13d3e2dd71_0_5): Students use jQuery to create their own online shop|[Shopping Cart Solution](https://popcode.org/?snapshot=14f1833a-6bff-4cbd-82b8-86d0cd761bdc)|45|
 |6.P|[Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_177): Students will add functionality to their previously designed Simpsons webpage| To Be Developed|45|
 |6.P|[Mario Mini JQuery Activity](https://popcode.org/?snapshot=d4d0c296-7847-4261-ad5f-c44d51398e4b): Students use jQuery to build a simple Mario game.| [Mario Solution](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)|20|
@@ -123,38 +123,31 @@
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |7.1|[JavaScript Exploration](https://popcode.org/?snapshot=1113bcf6-994d-4243-9ffa-8d61b44a7371): Explore some basic JavaScript concepts students learn in the intro to JS unit.|To be developed|15|
-|7.1|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
-|7.2|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
-|7.2|[Variables and Operators Treasure Quest Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Build an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
-|7.3|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e): Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
-|7.3|[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0): If your students struggled wit retrieving and using a user's input, check out this review lesson|To Be Developed|15|
-|7.3|[Input Drills](https://megknoll.github.io/codenation19/input-drills/): 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|45X2|
-|7.3|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
-|7.4|[jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0): This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() and .append to complete this project.|To Be Developed|15|
-|7.4|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af): Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.|To Be Developed|15|
-|7.4|[Popcode Activity](https://popcode.org/?snapshot=498059ab-82bc-4a2f-b0ac-fe6c8acd1999): Use JavaScript to create a program that allows the user to fill in the blanks to create a story |To Be Developed|15|
+|7.2|[Mad Libs Variable Practice](https://popcode.org/?snapshot=4cc13922-750d-428d-a727-f22f4bbc2bfc): This Popcode activity allows students to practice assigning values to variables.|To Be Developed|15|
+|7.3|[Calculate the Area Activity](https://popcode.org/?snapshot=2da57873-2632-4fe5-baf1-7bcae4cafb5a): In this activity, students will use variables and operators to calculate the area of different shapes.|To Be Developed|15|
+|7.3|[Variables and Operators Treasure Quest Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09): Build an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|To Be Developed|15|
+|7.4|[Inputs Calculator](https://popcode.org/?snapshot=fb4d1626-0d3d-48ed-a94f-7b1b0d8b8a9e): Practice input.val() and operators while creating this basic calculator.|To Be Developed|15|
+|7.4|[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0): If your students struggled wit retrieving and using a user's input, check out this review lesson|To Be Developed|15|
+|7.4|[Input Drills](https://megknoll.github.io/codenation19/input-drills/): 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|[Input Drill Solution](https://megknoll.github.io/codenation19/input-drills/)|45X2|
+|7.4|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300): Use your JQuery knowledge to make this profile preview screen work. You'll need to utilize inputs, variables, and event handlers.|To Be Developed|15|
+|7.5|[jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0): This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() and .append to complete this project.|To Be Developed|15|
+|7.5|[Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af): Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.|To Be Developed|15|
+|7.5|[Popcode Activity](https://popcode.org/?snapshot=498059ab-82bc-4a2f-b0ac-fe6c8acd1999): Use JavaScript to create a program that allows the user to fill in the blanks to create a story |To Be Developed|15|
 |7P|[jQuery Chat App](https://docs.google.com/presentation/d/1I5s91ET7EXU7oI27zJ_zZzbBMZkgg_QLE2cTPY8fvOw/edit#slide=id.g370dacb493_0_15): Students will review jQuery, .val(), and create a chat app.|To Be Developed|90|
 |7P|[Insta App](https://popcode.org/?snapshot=4e55751c-6a5f-4373-bdb5-31ca81b11101): Use JavaScript to build an Instagram app.|To Be Developed|90|
 |7.R|[Codecademy: Introduction to JavaScript](https://www.codecademy.com/courses/learn-javascript/lessons/introduction-to-javascript-deprecated/exercises/intro?action=resume_content_item): This lesson explains variables and string interpolation. Both of these topics are touched upon by Code Nation and Codecademy expands on the topic. |N/A|45X2|
 
 ----
-## Unit 8: Conditionals
+## Unit 8: Conditionals, Arrays, and Loops
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |8.1|[Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1): Use this cookie clicker game for some practice with event handling and conditionals.|[Cookie Clicker Solution](https://popcode.org/?snapshot=07de1436-feec-448b-8ded-486b92e5629f)|15|
 |8.2|[If/Else Code Modification Practice](https://popcode.org/?snapshot=87cae400-9c21-4309-98d4-e0711208561d): Use conditionals to check height|To Be Developed|15|
 |8.3|[The Login Page](https://popcode.org/?snapshot=2aa04be7-bce4-4d07-8956-37ae8b3edd60): Use conditionals to check login info|[Login Solution](https://popcode.org/?snapshot=4865856b-4e6a-48ce-b11c-c8bcd3ed6974)|15|
 |8.3|[Tiny Quiz](https://popcode.org/?snapshot=7686fa2b-24df-4bda-84d7-b75aa7ba31d0): Using conditional update the code so the application checks whether the user enters a correct Code Nation city.|[Tiny Quiz Solution](https://popcode.org/?snapshot=6b36b0b5-e4aa-45b9-961d-11b2f1204c75)|15|
-|8.R|[Codecademy:Control Flow](https://www.codecademy.com/courses/learn-javascript/lessons/js-control-flow-deprecated-i/exercises/control-flow-intro?action=resume_content_item):This lesson covers conditionals taught by Code Nation such as if...else, and continues into switch statements.|N/A|45X2|
-
-----
-
-
-## Unit 9: Arrays and Loops
-|Alignment|Resource and Description|Solution|Minutes|
-|:-------|:-------|:-------|:-------|
-|9.2|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e): Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
-|9.R|[Codecademy: Learn JavaScript: Arrays and Loops](https://www.codecademy.com/courses/learn-javascript/lessons/js-arrays-deprecated/exercises/arrays?action=resume_content_item): This lesson expands upon Code Nation topics and includes array methods, for, and while loops.|N/A|45X2|
+|8.3|[Codecademy:Control Flow](https://www.codecademy.com/courses/learn-javascript/lessons/js-control-flow-deprecated-i/exercises/control-flow-intro?action=resume_content_item):This lesson covers conditionals taught by Code Nation such as if...else, and continues into switch statements.|N/A|45X2|
+|8.5|[Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e): Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) Note: Exercises written for forEach but can be modified.| [Simple Drills Solution](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)|45|
+|8.R|[Codecademy: Learn JavaScript: Arrays and Loops](https://www.codecademy.com/courses/learn-javascript/lessons/js-arrays-deprecated/exercises/arrays?action=resume_content_item): This lesson expands upon Code Nation topics and includes array methods, for, and while loops.|N/A|45X2|
 
 ----
 
