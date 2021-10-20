@@ -16,7 +16,7 @@
 |1.1| [Codecademy](https://www.codecademy.com/learn/welcome-to-codecademy): This section allows students to make small changes to preexisting code so they can get excited about what programming can do|N/A|45|
 |1.3| [Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/): We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|N/A|N/A|
 |1.3| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=b0b290fc-2e3e-45c2-9074-d015780d28b4): Volunteers can use this fun bingo game as a team-building activity. Volunteers should update the questions for their classrooms. You'll split the class into 3 teams and have them answer questions from week 1.|N/A|15-30|
-|Alternative Lesson| [Volunteer Panel on Tech Lesson ](https://docs.google.com/presentation/d/19qzMFKwXXeb-wxKwvR6VyAiAP-rSjNVU1FWiDVBQoeM/edit#slide=id.geec94e6036_0_699): You can use this lesson if you would like to have a full class dedicated to introducing volunteers and having them participate in a panel to talk about careers in tech. |N/A|30-45min|
+|Volunteer Panel Lesson| [Volunteer Panel on Tech Lesson ](https://docs.google.com/presentation/d/19qzMFKwXXeb-wxKwvR6VyAiAP-rSjNVU1FWiDVBQoeM/edit#slide=id.geec94e6036_0_699): You can use this lesson if you would like to have a full class dedicated to introducing volunteers and having them participate in a panel to talk about careers in tech. |N/A|30-45min|
 
 
 ----
