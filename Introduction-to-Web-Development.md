@@ -189,8 +189,10 @@
 
 |Resource and Description|
 |:-------|
+| [Code Nation Skills: Non-Tech (A slide that explains what non-technical skills students can gain by participating in our classes!](https://docs.google.com/presentation/d/1TsME3qoU0cjrXqHzowu50DmAYBtuJOIs3C3KKTF2x-4/edit#slide=id.gebc197a62f_0_0)|
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)|
 | [LGBTQ+ History Month](https://www.csteachers.org/Stories/lgbtq-history-month-an-informal-exploration-on-the-history-of-lgbtq-cs-education)|An informal exploration on the history of LGBTQ+ CS Education|
+| [Keyboard Shortcuts (A couple of slides explaining helpful keyboard shortcuts](https://docs.google.com/presentation/d/109_dZeeT--DS5vtrvcg3MGUnE0WXNnUlQNav0eAgOpQ/edit#slide=id.geda0d2d9a1_0_2901)|
 | [CodeSlang Activity (Tech and Society)](https://drive.google.com/drive/folders/1s5mqHAjcIqbstvfLNOy62n5hECZoFddn)|
 | [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing): Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
 | [Field Trip (During)](https://drive.google.com/drive/folders/1VRnjJ-7cWvVFJOs2LSZ7QEhcmZUBNpz8): Use one of these slide decks during the field trip. Adjust to meet your specific field trip.  |
