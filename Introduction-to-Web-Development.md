@@ -37,6 +37,7 @@
 |2.R| [Codecademy: Introduction to HTML](https://www.codecademy.com/courses/learn-html/lessons/intro-to-html/exercises/intro):This section aligns closely with what students learn with Code Nation.|N/A|45X3|
 |2.Extension| [Codecademy: Tables](https://www.codecademy.com/courses/learn-html/lessons/tables/exercises/why-tables): This section covers a new HTML element that Code Nation does not cover but can be implemented by students once learned|N/A|45|
 |2.Extension| [Codecademy:HTML Document Standards](https://www.codecademy.com/courses/learn-html/lessons/common-html-elements/exercises/prepare-html): This section covers slightly more advanced coding concepts about HTML structure that Code Nation generally skips over|N/A|45|
+|2.Extension| [Unit 2 Mini Hackathon: Holiday Wishlist](https://docs.google.com/presentation/d/1-RcVdqiBZVbnrbeNrbvAlL2je8foQxVPZ_b-7FzbMSo/edit#slide=id.g930ccd6028_0_0): Mini Hackathon activity that can used to review HTML concepts and is holiday themed! |N/A|45|
 
 
 ----
@@ -63,6 +64,8 @@
 |3.R|[Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|45|
 |3.R| [Code HS: Styling Websites](https://codehs.com/library/course/1939/module/2819): In this unit, students learn the language CSS and use it to style their web pages. Students learn about the benefits of styling with CSS, and will use CSS to create several styled web pages of their own.|N/A|45X6|
 |3.Extension| [Patternizer](https://patternizer.com/w2gr): Fun way to learn about CSS Properties and design. |N/A|30|
+|3.Extension| [Unit 3 Mini Hackathon: New Years Activity](https://docs.google.com/presentation/d/1HNqMTZWgIwv4kUOhtFLeOGuMwPNF1dUc9bQtZ8h1NsI/edit#slide=id.g930ccd6028_0_0): Mini Hackathon activity that can used to review CSS concepts and is holiday themed! |N/A|45|
+
 
 
 ----
@@ -84,12 +87,15 @@
 |4.4|[Popcode Lab: Responsive Layout](https://popcode.org/?snapshot=203fdf77-0467-4917-acd1-7a45ee47eaa3): You have been hired to create a responsive website for an old social media account called MySpace. They want you to create a sample profile of a fake person.|To be developed|30|
 |4.P|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b): A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|N/A|45|
 |4.P|[CSS Zen Garden](https://www.csszengarden.com): Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|N/A|45|
+|4.P|[Pair Programming Reflection](https://docs.google.com/document/d/1RaezZdlftDLmAoO3TJJ5KePX5uIguIOW7C0EP1lbFi8/edit#heading=h.76cagj7epq0f): A reflection form you can have students fill out after they have completed the Unit 4 pair programming project after they've finished.|N/A|N/A|
 |4.R|[HTML CSS Layout review Kahoot!](https://create.kahoot.it/details/code-nation-intro-review-html-css-layout/a18ea6ea-b3ff-4254-b389-f70b7c37eed0): If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz|N/A|15|
 |4.R|[Layout and Positioning Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_14): Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned until this point.|N/A|45|
 |4.R|[HTML and CSS Review](https://popcode.org/?snapshot=d45c6d20-b8cb-4b58-8cd1-7c4d2d6a52c1): HTML and CSS Popcode activity for review.|N/A|15|
 |4.R| [Code HS: Advanced HTML and CSS](https://codehs.com/library/course/1939/module/2821): This unit dives deeper into different things we can do with HTML and CSS. Students practice advanced topics in HTML and CSS, including visibility, image filtering, interaction, and animation, to develop more advanced web sites.|N/A|45X6|
 |4.R| [Popcode Lab: Layout Practice](https://popcode.org/?snapshot=ad3a180d-a171-4a73-b0cb-2e192730f2ad): Using what we've learned about box model and flexbox, make the "Questions" column look like the "Answers" column.|To be Developed|30|
 |4.Extension| [CSS Grid](https://www.codecademy.com/courses/learn-css/lessons/css-grid-i/exercises/grid-intro?action=resume_content_item): This section covers a concept-grid-not discussed in Code Nation lessons |N/A|30|
+|4.Extension| [Unit 4 Mini Hackathon: Spring Break!](https://docs.google.com/presentation/d/1eTMl4FTY4VSmsP2obIi_2vBCMxuwl0Ela1dPl4fEoqk/edit#slide=id.gad45a60aea_0_1429): Mini Hackathon activity that can used to review Unit 4 concepts and is spring break themed. Could be done over several classes. |N/A|45X3|
+|4.Extension| [Unit 4 Mini Hackathon: Valentine's Day!](https://docs.google.com/presentation/d/1oxb_S5kE7FEKg-bE84WVx_zcanxY_7SBYRptBMZmH3Q/edit#slide=id.gbcb6f6a32e_0_0): Mini Hackathon activity that can used to review Unit 4 concepts and is Valentine's Day themed. Could be done over several classes. |N/A|45|
 ----
 ## Unit 5: Professional Skills
 |Alignment|Resource and Description|Solution|Minutes|
@@ -119,6 +125,7 @@
 |6.P|[Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1): Using your knowledge of jQuery, you will create an interactive website for a pizzeria.| To be developed|45X2|
 |6.P|[Unit 6 Review Lab: Online Report Card](https://popcode.org/?snapshot=25a852c5-2008-42c3-bb3c-a57c1ad9afd1): Using your knowledge of jQuery, create an Online Report Card.| To be developed|45|
 |6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
+|6.R|[HTML, CSS, and jQuery Review](https://docs.google.com/presentation/d/1jQtmOKeIVwuNklubwSoGzqKji1k_qSV3UTiOZpMzxSE/edit#slide=id.gdab7facdae_0_8): A review of HTML, CSS, and jQuery concepts that you can use the end of the unit for a quick spiral review.|N/A|20|
 ----
 
 ## Unit 7: Introduction to JavaScript
@@ -191,6 +198,8 @@
 |Resource and Description|
 |:-------|
 | [Code Nation Skills: Non-Tech (A slide that explains what non-technical skills students can gain by participating in our classes!](https://docs.google.com/presentation/d/1TsME3qoU0cjrXqHzowu50DmAYBtuJOIs3C3KKTF2x-4/edit#slide=id.gebc197a62f_0_0)|
+| [Achieving Your Goals Through Code: Reading and Reflection Activity](https://docs.google.com/document/d/1F3QnF6mC-tAFkfu4HzjIvgf5xKFX4IXntwx8qtji0Ts/edit#heading=h.quiyfk434pu4)|
+| [Sample Mid-Year Reflection Worksheet](https://docs.google.com/document/d/1IGzqIEdrgSMuN6zjfXrbYejHwgFE9RIUFWt_8zbjZ3M/edit): Worksheet that can be used to help facilitate a mid year cogen. |
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)|
 | [LGBTQ+ History Month](https://www.csteachers.org/Stories/lgbtq-history-month-an-informal-exploration-on-the-history-of-lgbtq-cs-education)|An informal exploration on the history of LGBTQ+ CS Education|
 | [Keyboard Shortcuts (A couple of slides explaining helpful keyboard shortcuts](https://docs.google.com/presentation/d/109_dZeeT--DS5vtrvcg3MGUnE0WXNnUlQNav0eAgOpQ/edit#slide=id.geda0d2d9a1_0_2901)|
@@ -199,6 +208,8 @@
 | [Field Trip (During)](https://drive.google.com/drive/folders/1VRnjJ-7cWvVFJOs2LSZ7QEhcmZUBNpz8): Use one of these slide decks during the field trip. Adjust to meet your specific field trip.  |
 | [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119):  Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
 | [Whiteboard video playlist](https://www.youtube.com/watch?v=KQzaf57U9rQ&list=PLA2Mf-NKtBV3AqhpX_WZRldJCcDUlycNN&index=2): Whiteboard animation videos to summarize basic concepts by Code Nation volunteer Stephen Woo|
+| [Viewing Recommendations: Spycraft on Netflix](https://docs.google.com/document/d/1hLtmQVrJrjPIiRQTpP8ORkThW8sj2nRQ-HQo7vt8hq0/edit#heading=h.jcx6mg7s6we): A list of recommended episodes from the Netflix series Spycraft. Might be of interest to any student who has expressed interest in knowing more about "hacking." |
+| [Viewing Recommendations: Scifi](https://docs.google.com/document/d/1Dw6qs3Gei1wK6Z-KgVeuVWO06pQgGV0LdvRCA6H1j_E/edit): Viewing/reading recommendations for students who have expressed an interest in science fiction |
 ----
 ## Tech and Society 
 
