@@ -221,7 +221,7 @@
 | [Spot the Surveillance Activity (Tech and Society)](https://drive.google.com/drive/folders/10Wvd7QwiQYwYSH8ZkJhZErAnBPmqcoXJ)|
 | [Spot the Surveillance Activity (Tech and Society)](https://drive.google.com/drive/folders/1klGkotfzyH9Q6gmBPSktNpPdPFbm0qrx)|
 | [Survival of Best Fit Activity (Tech and Society)](https://drive.google.com/drive/folders/1klGkotfzyH9Q6gmBPSktNpPdPFbm0qrx)|
-| [Coded Bias Documentary lesson + activity] (Tech and Society)](https://docs.google.com/presentation/d/105yAleM-KSWVNkesrbB1n00cW2ktY32WA-0RWTpS-fE/edit#slide=id.gf31a4bf73a_0_712)|
+| [Coded Bias Documentary lesson + activity (Tech and Society)](https://docs.google.com/presentation/d/105yAleM-KSWVNkesrbB1n00cW2ktY32WA-0RWTpS-fE/edit?usp=sharing)|
 
 ----
 ## Digital Citizenship
