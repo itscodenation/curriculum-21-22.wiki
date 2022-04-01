@@ -128,6 +128,8 @@
 |6.P|[Unit 6 Review Lab: Online Report Card](https://popcode.org/?snapshot=25a852c5-2008-42c3-bb3c-a57c1ad9afd1): Using your knowledge of jQuery, create an Online Report Card.| To be developed|45|
 |6.R|[Interactive jQuery Reference Table](https://popcode.org/?snapshot=65f0080f-9311-4a1a-9e9f-8c5ca1d9feed): This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|N/A|15|
 |6.R|[HTML, CSS, and jQuery Review](https://docs.google.com/presentation/d/1jQtmOKeIVwuNklubwSoGzqKji1k_qSV3UTiOZpMzxSE/edit#slide=id.gdab7facdae_0_8): A review of HTML, CSS, and jQuery concepts that you can use the end of the unit for a quick spiral review.|N/A|20|
+|6.R|[jQuery Concept & Vocab Review](https://docs.google.com/presentation/d/1XSqFvpHtUn5D9FtsDPNdGXMFeZ8VgndjCYX939eaZVw/edit?usp=sharing): End of unit 6 review.|N/A|45|
+
 ----
 
 ## Unit 7: Introduction to JavaScript
