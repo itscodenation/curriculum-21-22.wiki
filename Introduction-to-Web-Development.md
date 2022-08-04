@@ -132,6 +132,16 @@
 
 ----
 
+## Unit 8: Functions 
+|Alignment|Resource and Description|Solution|Minutes|
+|:-------|:-------|:-------|:-------|
+|8.5|[Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21): This activity gives students more time to practice calling and working with functions by making a calendar.| [Calendar solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)|30|
+|8.5|[Complete a Calculator](https://glitch.com/~calculator-practice): Completing, creating, and calling functions Independent Practice| [Cal Solution](https://glitch.com/~calculator-practice-solution)|20|
+|8.5|[Variable Function Practice](https://glitch.com/~variable-function-practice): Turn parts of the page different colors Guided Practice. Includes topics like: Variables, Functions, Parameters and Scope |[Solution](https://glitch.com/~variable-function-practice-solution)|20|
+|8.5|[Balloon Popping Game](https://glitch.com/~balloon-practice): Variables and Function Practice for use during a guided practice or independent practice |[Balloon Popping solution code](https://glitch.com/~balloon-practice-solution)|20|
+
+----
+
 ## Extension: Animations and Collisions
 
 |Resource and Description|
